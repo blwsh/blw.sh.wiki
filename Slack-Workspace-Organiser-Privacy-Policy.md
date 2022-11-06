@@ -12,39 +12,36 @@ Questions or concerns? Reading this privacy notice will help you understand your
 
 SUMMARY OF KEY POINTS
 
-This summary provides key points from our privacy notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our table of contents below to find the section you are looking for. You can also click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#toc) to go directly to our table of contents.
+This summary provides key points from our privacy notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our table of contents below to find the section you are looking for.
 
-What personal information do we process? When you visit, use, or navigate our Services, we may process personal information depending on how you interact with Slack Workspace Organiser and the Services, the choices you make, and the products and features you use. Click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#personalinfo) to learn more.
+What personal information do we process? When you visit, use, or navigate our Services, we may process personal information depending on how you interact with Slack Workspace Organiser and the Services, the choices you make, and the products and features you use.
 
 Do we process any sensitive personal information? We do not process sensitive personal information.
 
 Do we receive any information from third parties? We do not receive any information from third parties.
 
-How do we process your information? We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#infouse) to learn more.
+How do we process your information? We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so.
 
-In what situations and with which parties do we share personal information? We may share information in specific situations and with specific third parties. Click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#whoshare) to learn more.
+In what situations and with which parties do we share personal information? We may share information in specific situations and with specific third parties.
 
-What are your rights? Depending on w[here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#privacyrights) you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Click here to learn more.
+What are your rights? Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information.
 
 How do you exercise your rights? The easiest way to exercise your rights is by filling out our data subject request form available here: https://blw.sh/, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
 
-Want to learn more about what Slack Workspace Organiser does with any information we collect? Click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#toc) to review the notice in full.
-
-
 TABLE OF CONTENTS
 
-[1. WHAT INFORMATION DO WE COLLECT?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#infocollect)
-[2. HOW DO WE PROCESS YOUR INFORMATION?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#infouse)
-[3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL INFORMATION?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#legalbases)
-[4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#whoshare)
-[5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#cookies)
-[6. HOW LONG DO WE KEEP YOUR INFORMATION?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#inforetain)
-[7. WHAT ARE YOUR PRIVACY RIGHTS?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#privacyrights)
-[8. CONTROLS FOR DO-NOT-TRACK FEATURES](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#DNT)
-[9. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#caresidents)
-[10. DO WE MAKE UPDATES TO THIS NOTICE?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#policyupdates)
-[11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#contact)
-[12. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#request)
+1. WHAT INFORMATION DO WE COLLECT?
+2. HOW DO WE PROCESS YOUR INFORMATION?
+3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL INFORMATION?
+4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
+5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
+6. HOW LONG DO WE KEEP YOUR INFORMATION?
+7. WHAT ARE YOUR PRIVACY RIGHTS?
+8. CONTROLS FOR DO-NOT-TRACK FEATURES
+9. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
+10. DO WE MAKE UPDATES TO THIS NOTICE?
+11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
+12. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 
 1. WHAT INFORMATION DO WE COLLECT?
 
@@ -76,13 +73,13 @@ In Short: We only process your personal information when we believe it is necess
 If you are located in the EU or UK, this section applies to you.
 
 The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the valid legal bases we rely on in order to process your personal information. As such, we may rely on the following legal bases to process your personal information:
-Consent. We may process your information if you have given us permission (i.e. consent) to use your personal information for a specific purpose. You can withdraw your consent at any time. Click [here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#withdrawconsent) to learn more.
+Consent. We may process your information if you have given us permission (i.e. consent) to use your personal information for a specific purpose. You can withdraw your consent at any time.
 Legal Obligations. We may process your information where we believe it is necessary for compliance with our legal obligations, such as to cooperate with a law enforcement body or regulatory agency, exercise or defend our legal rights, or disclose your information as evidence in litigation in which we are involved.
 Vital Interests. We may process your information where we believe it is necessary to protect your vital interests or the vital interests of a third party, such as situations involving potential threats to the safety of any person.
 
 If you are located in Canada, this section applies to you.
 
-We may process your information if you have given us specific permission (i.e. express consent) to use your personal information for a specific purpose, or in situations w[here](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#withdrawconsent) your permission can be inferred (i.e. implied consent). You can withdraw your consent at any time. Click here to learn more.
+We may process your information if you have given us specific permission (i.e. express consent) to use your personal information for a specific purpose, or in situations where your permission can be inferred (i.e. implied consent). You can withdraw your consent at any time. Click here to learn more.
 
 In some exceptional cases, we may be legally permitted under applicable law to process your information without your consent, including, for example:
 If collection is clearly in the interests of an individual and consent cannot be obtained in a timely way
@@ -122,7 +119,7 @@ When we have no ongoing legitimate business need to process your personal inform
 
 In Short: In some regions, such as the European Economic Area (EEA), United Kingdom (UK), and Canada, you have rights that allow you greater access to and control over your personal information. You may review, change, or terminate your account at any time.
 
-In some regions (like the EEA, UK, and Canada), you have certain rights under applicable data protection laws. These may include the right (i) to request access and obtain a copy of your personal information, (ii) to request rectification or erasure; (iii) to restrict the processing of your personal information; and (iv) if applicable, to data portability. In certain circumstances, you may also have the right to object to the processing of your personal information. You can make such a request by contacting us by using the contact details provided in the section '[HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#contact)' below.
+In some regions (like the EEA, UK, and Canada), you have certain rights under applicable data protection laws. These may include the right (i) to request access and obtain a copy of your personal information, (ii) to request rectification or erasure; (iii) to restrict the processing of your personal information; and (iv) if applicable, to data portability. In certain circumstances, you may also have the right to object to the processing of your personal information. You can make such a request by contacting us by using the contact details provided in the section 'HOW CAN YOU CONTACT US ABOUT THIS NOTICE?' below.
 
 We will consider and act upon any request in accordance with applicable data protection laws.
  
@@ -130,7 +127,7 @@ If you are located in the EEA or UK and you believe we are unlawfully processing
 
 If you are located in Switzerland, the contact details for the data protection authorities are available here: https://www.edoeb.admin.ch/edoeb/en/home.html.
 
-Withdrawing your consent: If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us by using the contact details provided in the section '[HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](https://app.termly.io/dashboard/website/bcb7fd99-4742-4cef-ae12-e244c49d2128/privacy-policy#contact)' below.
+Withdrawing your consent: If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us by using the contact details provided in the section 'HOW CAN YOU CONTACT US ABOUT THIS NOTICE?' below.
 
 However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.
 
