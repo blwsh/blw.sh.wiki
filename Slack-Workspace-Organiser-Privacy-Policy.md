@@ -1,4 +1,4 @@
-Slack Workspace Organiser does not collect any personal information. We do store a token in local storage which is retrieved from Slack requests in order to communicate with the Slack API on your behalf. No data is used for any other purposes.
+Slack Workspace Organiser does not collect any personal information. We do store a token in local storage which is retrieved from Slack requests. This is done so the extension can communicate with the Slack API on your behalf. purpose. 
 
 If you have any questions or inquiries regarding the privacy policy, please contact [ben@blw.sh](mailto:ben@blw.sh).
 
